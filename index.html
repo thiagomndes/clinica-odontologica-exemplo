@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorriso &amp; Vida — Clínica Odontológica no Dirceu, Teresina</title>
+  <meta name="description" content="Clínica odontológica no Dirceu, em Teresina – PI. Limpeza, clareamento, aparelho, implantes, canal e facetas. Agende sua consulta pelo WhatsApp.">
+  <meta property="og:title" content="Sorriso &amp; Vida — Clínica Odontológica no Dirceu, Teresina">
+  <meta property="og:description" content="Seu sorriso em boas mãos: limpeza, clareamento, aparelho, implantes e mais. Agende pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thiagomndes.github.io/clinica-odontologica-exemplo/">
+  <meta property="og:image" content="https://thiagomndes.github.io/clinica-odontologica-exemplo/assets/img/dentista.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Aplica o tema salvo antes da página aparecer, para não piscar.
+    try {
+      var tema = localStorage.getItem("sorriso-tema");
+      if (tema === "dark" || (tema !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    } catch (e) { /* sem armazenamento */ }
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-in">
+      <a class="logo" href="#topo" aria-label="Sorriso e Vida — voltar ao topo">
+        <span class="logo-mark" aria-hidden="true">🦷</span>
+        <span>Sorriso &amp; Vida<small>Clínica Odontológica</small></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#tratamentos">Tratamentos</a></li>
+          <li><a href="#sorrisos">Sorrisos</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-btn" id="themeBtn" type="button" aria-label="Mudar para modo noturno">🌙</button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+        <a class="btn btn-whats" href="https://wa.me/5586999990000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20consulta%20na%20Sorriso%20%26%20Vida." target="_blank" rel="noopener"><span>💬</span> <span>WhatsApp</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="topo">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-in">
+        <div class="reveal">
+          <span class="eyebrow">Clínica odontológica no Dirceu • Teresina – PI</span>
+          <h1>Seu sorriso em <span>boas mãos</span></h1>
+          <p class="lead">Cuidado completo para a saúde do seu sorriso: limpeza, clareamento, aparelho, implantes e muito mais, com atendimento próximo e preço justo.</p>
+          <div class="hero-cta">
+            <a class="btn btn-whats" href="https://wa.me/5586999990000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20consulta%20na%20Sorriso%20%26%20Vida." target="_blank" rel="noopener">💬 Agendar pelo WhatsApp</a>
+            <a class="btn btn-outline" href="#tratamentos">Ver tratamentos</a>
+          </div>
+          <p class="hero-note">📍 Av. Principal do Dirceu, 1234 — Dirceu I, Teresina – PI &nbsp;•&nbsp; Seg a Sex, 8h às 18h</p>
+        </div>
+        <div class="hero-photo reveal">
+          <img src="assets/img/dentista.webp" alt="Dentista sorrindo em consultório moderno da clínica Sorriso e Vida" width="1024" height="683">
+          <div class="hero-card">
+            <span class="stars" aria-label="Avaliação 4,9 de 5">★★★★★</span>
+            <strong>4,9 de 5</strong>
+            <span>Mais de 2.500 sorrisos cuidados</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Números -->
+    <section aria-label="Números da clínica" style="padding-top: 0;">
+      <div class="container stats">
+        <div class="stat reveal"><strong>10+ anos</strong><span>de experiência</span></div>
+        <div class="stat reveal"><strong>2.500+</strong><span>pacientes atendidos</span></div>
+        <div class="stat reveal"><strong>4,9 ★</strong><span>avaliação dos pacientes</span></div>
+      </div>
+    </section>
+
+    <!-- Tratamentos -->
+    <section id="tratamentos" class="alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Tratamentos</span>
+          <h2>O que a gente cuida pra você</h2>
+          <p>Valores e durações de referência. O plano ideal é definido na avaliação, sem custo.</p>
+        </div>
+        <div class="cards">
+          <article class="card reveal">
+            <h3>🪥 Limpeza e profilaxia</h3>
+            <p>Limpeza completa, remoção de tártaro e polimento para manter o sorriso saudável.</p>
+            <div class="price">R$ 120 <small>• 50 min</small></div>
+            <button class="btn btn-whats" type="button" data-tratamento="Limpeza e profilaxia">Agendar</button>
+          </article>
+          <article class="card reveal">
+            <h3>✨ Clareamento dental</h3>
+            <p>Dentes mais brancos com segurança, no consultório ou com moldeiras em casa.</p>
+            <div class="price">R$ 350 <small>• 1h por sessão</small></div>
+            <button class="btn btn-whats" type="button" data-tratamento="Clareamento dental">Agendar</button>
+          </article>
+          <article class="card reveal">
+            <h3>😁 Aparelho ortodôntico</h3>
+            <p>Aparelho fixo ou alinhadores para alinhar o sorriso em qualquer idade.</p>
+            <div class="price">R$ 180 <small>/mês • avaliação</small></div>
+            <button class="btn btn-whats" type="button" data-tratamento="Aparelho ortodôntico">Agendar</button>
+          </article>
+          <article class="card reveal">
+            <h3>🦷 Implante dentário</h3>
+            <p>Recupere a firmeza e a confiança para comer e sorrir sem preocupação.</p>
+            <div class="price">a partir de R$ 1.800 <small>• avaliação</small></div>
+            <button class="btn btn-whats" type="button" data-tratamento="Implante dentário">Agendar</button>
+          </article>
+          <article class="card reveal">
+            <h3>🩺 Tratamento de canal</h3>
+            <p>Alívio da dor e preservação do dente, com tecnologia e cuidado.</p>
+            <div class="price">a partir de R$ 450 <small>• avaliação</small></div>
+            <button class="btn btn-whats" type="button" data-tratamento="Tratamento de canal">Agendar</button>
+          </article>
+          <article class="card reveal">
+            <h3>💎 Facetas de porcelana</h3>
+            <p>Transformação do sorriso com facetas naturais e duradouras.</p>
+            <div class="price">a partir de R$ 1.200 <small>• por dente</small></div>
+            <button class="btn btn-whats" type="button" data-tratamento="Facetas de porcelana">Agendar</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="sorrisos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Sorrisos de verdade</span>
+          <h2>Gente que voltou a sorrir com a gente</h2>
+          <p>Pacientes reais, sorrisos reais. O próximo pode ser o seu.</p>
+        </div>
+        <div class="gallery">
+          <figure class="reveal">
+            <img src="assets/img/paciente-1.jpg" alt="Paciente sorrindo na cadeira do consultório após atendimento" width="1200" height="801" loading="lazy">
+            <figcaption>Mariana, 28 anos<span>Clareamento dental</span></figcaption>
+          </figure>
+          <figure class="reveal">
+            <img src="assets/img/paciente-2.webp" alt="Paciente sorrindo e fazendo sinal de positivo após consulta" width="1024" height="683" loading="lazy">
+            <figcaption>Camila, 34 anos<span>Limpeza e profilaxia</span></figcaption>
+          </figure>
+          <figure class="reveal">
+            <img src="assets/img/paciente-3.jpg" alt="Paciente sorrindo após transformação do sorriso" width="1920" height="1280" loading="lazy">
+            <figcaption>Juliana, 41 anos<span>Facetas de porcelana</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="alt">
+      <div class="container about-in">
+        <div class="reveal">
+          <img src="assets/img/atendimento.jpg" alt="Dentista atendendo paciente no consultório da clínica" width="2560" height="1707" loading="lazy">
+        </div>
+        <div class="reveal">
+          <span class="eyebrow">Sobre a clínica</span>
+          <h2>Atendimento próximo, do primeiro oi até o fim do tratamento</h2>
+          <p>A Sorriso &amp; Vida nasceu no Dirceu para ser a clínica do bairro: sem enrolação, com hora marcada respeitada e explicação clara de cada passo do tratamento.</p>
+          <ul>
+            <li>Avaliação inicial sem custo</li>
+            <li>Equipamentos modernos e esterilização rigorosa</li>
+            <li>Parcelamento no cartão e no boleto</li>
+            <li>Atendimento para toda a família</li>
+          </ul>
+          <div class="doctor-card">
+            <img src="assets/img/dentista-2.webp" alt="Retrato do Dr. Rafael Almeida, responsável técnico da clínica" width="1024" height="683" loading="lazy">
+            <div>
+              <strong>Dr. Rafael Almeida</strong>
+              <span>Responsável técnico • CRO-PI 1234</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Depoimentos</span>
+          <h2>O que dizem quem já passou por aqui</h2>
+        </div>
+        <div class="quotes">
+          <blockquote class="quote reveal">
+            <p>“Eu tinha medo de dentista e hoje vou tranquila. O Dr. Rafael explica tudo e o clareamento ficou perfeito.”</p>
+            <footer>
+              <img src="assets/img/paciente-1.jpg" alt="Foto de Mariana" width="1200" height="801" loading="lazy">
+              <div><strong>Mariana</strong><span>Clareamento dental</span></div>
+            </footer>
+          </blockquote>
+          <blockquote class="quote reveal">
+            <p>“Marquei pelo WhatsApp no mesmo dia e fui atendida no horário. Limpeza ótima e preço justo.”</p>
+            <footer>
+              <img src="assets/img/paciente-2.webp" alt="Foto de Camila" width="1024" height="683" loading="lazy">
+              <div><strong>Camila</strong><span>Limpeza e profilaxia</span></div>
+            </footer>
+          </blockquote>
+          <blockquote class="quote reveal">
+            <p>“Coloquei as facetas e mudou minha autoestima. Atendimento impecável do início ao fim.”</p>
+            <footer>
+              <img src="assets/img/paciente-3.jpg" alt="Foto de Juliana" width="1920" height="1280" loading="lazy">
+              <div><strong>Juliana</strong><span>Facetas de porcelana</span></div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Agendamento -->
+    <section id="agendamento" class="alt">
+      <div class="container">
+        <div class="section-head reveal" style="margin-left: auto; margin-right: auto; text-align: center;">
+          <span class="eyebrow">Agendamento</span>
+          <h2>Marque sua consulta</h2>
+          <p>Preencha e confirme pelo WhatsApp — a gente responde rapidinho.</p>
+        </div>
+        <form class="form-card reveal" id="formAgendamento">
+          <div class="field">
+            <label for="nome">Seu nome</label>
+            <input id="nome" name="nome" type="text" placeholder="Digite seu nome" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="tratamento">Tratamento</label>
+            <select id="tratamento" name="tratamento" required>
+              <option value="" selected>Escolha um tratamento</option>
+              <option>Limpeza e profilaxia</option>
+              <option>Clareamento dental</option>
+              <option>Aparelho ortodôntico</option>
+              <option>Implante dentário</option>
+              <option>Tratamento de canal</option>
+              <option>Facetas de porcelana</option>
+              <option>Avaliação inicial</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="data">Data</label>
+              <input id="data" name="data" type="date" required>
+            </div>
+            <div class="field">
+              <label for="hora">Horário</label>
+              <select id="hora" name="hora" required>
+                <option value="" selected>Escolha o horário</option>
+                <option>08:00</option>
+                <option>09:00</option>
+                <option>10:00</option>
+                <option>11:00</option>
+                <option>13:00</option>
+                <option>14:00</option>
+                <option>15:00</option>
+                <option>16:00</option>
+                <option>17:00</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn btn-whats" type="submit">💬 Confirmar pelo WhatsApp</button>
+          <p class="form-note">Sem compromisso: você confirma o horário direto com a clínica.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+      <div class="container contact-in">
+        <div class="reveal">
+          <span class="eyebrow">Contato</span>
+          <h2>Onde a gente está</h2>
+          <address>
+            <p class="big">Sorriso &amp; Vida — Clínica Odontológica</p>
+            <p>📍 Av. Principal do Dirceu, 1234 — Dirceu I, Teresina – PI</p>
+            <p>📞 (86) 99999-0000 — WhatsApp</p>
+            <p>🕐 Segunda a sexta, 8h às 18h • Sábado, 8h às 12h</p>
+          </address>
+          <p><a class="btn btn-outline" href="https://wa.me/5586999990000?text=Ol%C3%A1!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20a%20cl%C3%ADnica%20Sorriso%20%26%20Vida." target="_blank" rel="noopener">💬 Chamar no WhatsApp</a></p>
+        </div>
+        <div class="map-box reveal">
+          <div>
+            <p style="font-size: 2rem; margin: 0;">📍</p>
+            <p><strong>Dirceu I — Teresina, PI</strong><br>Fácil acesso, na avenida principal do bairro.</p>
+            <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Dirceu+Teresina+PI" target="_blank" rel="noopener">Como chegar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container footer-in">
+      <div>
+        <h3>🦷 Sorriso &amp; Vida</h3>
+        <p>Clínica odontológica no Dirceu, Teresina – PI.<br>Seu sorriso em boas mãos.</p>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <p>(86) 99999-0000<br>Av. Principal do Dirceu, 1234 — Dirceu I<br>Seg a Sex, 8h às 18h • Sáb, 8h às 12h</p>
+      </div>
+      <p class="disclaimer">Site de exemplo fictício, criado por Thiago Mendes para demonstração. Nome, telefone, endereço, preços, depoimentos e fotos são ilustrativos e devem ser trocados pelos dados reais da clínica. © <span id="ano">2026</span> Sorriso &amp; Vida (exemplo).</p>
+    </div>
+  </footer>
+
+  <a class="float-whats" href="https://wa.me/5586999990000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20consulta%20na%20Sorriso%20%26%20Vida." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">💬</a>
+
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>
